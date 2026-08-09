@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        Verificación de Documentos
+    </title>
+
+    <link
+        rel="stylesheet"
+        href="estilos.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- =====================================
+         ENCABEZADO
+    ====================================== -->
+
+    <header class="header">
+
+        <div class="contenedor header-inner">
+
+
+            <div class="logo-area">
+
+                <img
+                    src="logo.png"
+                    alt="Logo institucional"
+                    class="logo"
+                >
+
+                <div class="institucion">
+
+                    <h1>
+                        Colegio Almirante Padilla I.E.D.
+                    </h1>
+
+                    <p>
+                        Sistema de verificación documental
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <nav>
+
+                <a href="#inicio">
+                    Inicio
+                </a>
+
+                <a href="#verificar">
+                    Verificar
+                </a>
+
+                <a href="#informacion">
+                    Información
+                </a>
+
+            </nav>
+
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =====================================
+         PORTADA
+    ====================================== -->
+
+    <section
+        class="hero"
+        id="inicio"
+    >
+
+        <div class="hero-overlay"></div>
+
+
+        <div class="contenedor hero-contenido">
+
+            <div class="hero-texto">
+
+                <span class="etiqueta">
+                    CONSULTA DOCUMENTAL
+                </span>
+
+
+                <h2>
+
+                    Verificación de
+
+                    <span>
+                        Documentos
+                    </span>
+
+                </h2>
+
+
+                <p>
+
+                    Consulte y visualice los documentos
+                    asociados a un código de verificación.
+
+                </p>
+
+
+                <a
+                    href="#verificar"
+                    class="btn-principal"
+                >
+
+                    VERIFICAR DOCUMENTO
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================
+         CONTENIDO
+    ====================================== -->
+
+    <main class="contenedor">
+
+
+        <!-- =====================================
+             VERIFICADOR
+        ====================================== -->
+
+        <section
+            class="panel"
+            id="verificar"
+        >
+
+
+            <div class="titulo">
+
+                <span>
+                    SISTEMA DE CONSULTA
+                </span>
+
+                <h2>
+                    Verificar documento
+                </h2>
+
+                <p>
+
+                    Digite el código de verificación
+                    para consultar los documentos.
+
+                </p>
+
+            </div>
+
+
+
+            <!-- FORMULARIO -->
+
+            <div class="formulario">
+
+                <label for="codigo">
+
+                    Código de verificación
+
+                </label>
+
+
+                <div class="form-linea">
+
+                    <input
+                        type="text"
+                        id="codigo"
+                        placeholder="Ingrese el código"
+                        autocomplete="off"
+                    >
+
+
+                    <button
+                        type="button"
+                        id="btnVerificar"
+                    >
+
+                        VERIFICAR
+
+                    </button>
+
+                </div>
+
+
+                <small>
+
+                    Código de demostración:
+                    <strong>eayg2010</strong>
+
+                </small>
+
+            </div>
+
+
+
+            <!-- =====================================
+                 ERROR
+            ====================================== -->
+
+            <div
+                id="error"
+                class="error oculto"
+            >
+
+                <div class="error-icono">
+                    !
+                </div>
+
+                <div>
+
+                    <strong>
+                        Código no encontrado
+                    </strong>
+
+                    <p id="textoError">
+
+                        El código ingresado no es válido.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =====================================
+                 RESULTADO
+            ====================================== -->
+
+            <div
+                id="resultado"
+                class="resultado oculto"
+            >
+
+
+                <!-- CABECERA RESULTADO -->
+
+                <div class="resultado-header">
+
+
+                    <div class="check">
+                        ✓
+                    </div>
+
+
+                    <div>
+
+                        <span>
+                            CONSULTA REALIZADA
+                        </span>
+
+                        <h3>
+                            Documentos encontrados
+                        </h3>
+
+                    </div>
+
+
+                </div>
+
+
+
+                <!-- INFORMACIÓN -->
+
+                <div class="informacion-documento">
+
+
+                    <div class="institucion-resultado">
+
+
+                        <img
+                            src="logo.png"
+                            alt="Logo"
+                        >
+
+
+                        <div>
+
+                            <span>
+                                INSTITUCIÓN EDUCATIVA
+                            </span>
+
+                            <h3>
+                                Colegio Almirante Padilla I.E.D.
+                            </h3>
+
+                            <p>
+                                Documentos asociados al código consultado
+                            </p>
+
+                        </div>
+
+
+                    </div>
+
+
+
+                    <div class="datos">
+
+
+                        <div>
+
+                            <span>
+                                CÓDIGO
+                            </span>
+
+                            <strong id="codigoMostrado">
+                                -
+                            </strong>
+
+                        </div>
+
+
+                        <div>
+
+                            <span>
+                                ESTADO
+                            </span>
+
+                            <strong class="valido">
+                                REGISTRO ENCONTRADO
+                            </strong>
+
+                        </div>
+
+
+                        <div>
+
+                            <span>
+                                DOCUMENTOS
+                            </span>
+
+                            <strong>
+                                2 documentos disponibles
+                            </strong>
+
+                        </div>
+
+
+                        <div>
+
+                            <span>
+                                FORMATO
+                            </span>
+
+                            <strong>
+                                Imagen digital
+                            </strong>
+
+                        </div>
+
+
+                    </div>
+
+
+                </div>
+
+
+
+                <!-- =====================================
+                     DOCUMENTOS
+                ====================================== -->
+
+                <div class="documentos">
+
+
+                    <div class="documentos-titulo">
+
+                        <span>
+                            DOCUMENTOS DISPONIBLES
+                        </span>
+
+                        <h3>
+                            Documentación asociada
+                        </h3>
+
+                    </div>
+
+
+
+                    <div class="documentos-grid">
+
+
+                        <!-- =============================
+                             ACTA
+                        ============================== -->
+
+                        <article class="documento-card">
+
+
+                            <div class="documento-imagen">
+
+                                <img
+                                    src="acta.png"
+                                    alt="Acta"
+                                >
+
+                                <div class="etiqueta-documento">
+                                    ACTA
+                                </div>
+
+                            </div>
+
+
+                            <div class="documento-info">
+
+                                <span>
+                                    DOCUMENTO 01
+                                </span>
+
+                                <h4>
+                                    Acta Académica
+                                </h4>
+
+                                <p>
+                                    Documento digital asociado
+                                    al registro consultado.
+                                </p>
+
+
+                                <div class="acciones">
+
+
+                                    <button
+                                        class="btn-accion ver"
+                                        type="button"
+                                        data-documento="acta.png"
+                                    >
+
+                                        👁 Ver
+
+                                    </button>
+
+
+                                    <button
+                                        class="btn-accion imprimir"
+                                        type="button"
+                                        data-documento="acta.png"
+                                    >
+
+                                        🖨 Imprimir
+
+                                    </button>
+
+
+                                    <a
+                                        href="acta.png"
+                                        download="acta.png"
+                                        class="btn-accion descargar"
+                                    >
+
+                                        ↓ Descargar
+
+                                    </a>
+
+
+                                </div>
+
+                            </div>
+
+                        </article>
+
+
+
+                        <!-- =============================
+                             DIPLOMA
+                        ============================== -->
+
+                        <article class="documento-card">
+
+
+                            <div class="documento-imagen">
+
+                                <img
+                                    src="diploma.png"
+                                    alt="Diploma"
+                                >
+
+                                <div class="etiqueta-documento">
+                                    DIPLOMA
+                                </div>
+
+                            </div>
+
+
+                            <div class="documento-info">
+
+                                <span>
+                                    DOCUMENTO 02
+                                </span>
+
+                                <h4>
+                                    Diploma Académico
+                                </h4>
+
+                                <p>
+                                    Documento digital asociado
+                                    al registro consultado.
+                                </p>
+
+
+                                <div class="acciones">
+
+
+                                    <button
+                                        class="btn-accion ver"
+                                        type="button"
+                                        data-documento="diploma.png"
+                                    >
+
+                                        👁 Ver
+
+                                    </button>
+
+
+                                    <button
+                                        class="btn-accion imprimir"
+                                        type="button"
+                                        data-documento="diploma.png"
+                                    >
+
+                                        🖨 Imprimir
+
+                                    </button>
+
+
+                                    <a
+                                        href="diploma.png"
+                                        download="diploma.png"
+                                        class="btn-accion descargar"
+                                    >
+
+                                        ↓ Descargar
+
+                                    </a>
+
+
+                                </div>
+
+                            </div>
+
+                        </article>
+
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- AVISO -->
+
+                <div class="aviso">
+
+                    <strong>
+                        Aviso:
+                    </strong>
+
+                    Esta interfaz corresponde a una demostración
+                    de consulta documental. La visualización de
+                    archivos no constituye por sí misma una
+                    certificación oficial de autenticidad.
+
+                </div>
+
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- =====================================
+             PASOS
+        ====================================== -->
+
+        <section
+            class="pasos"
+            id="informacion"
+        >
+
+
+            <div class="paso">
+
+                <span>
+                    01
+                </span>
+
+                <h3>
+                    Ingrese el código
+                </h3>
+
+                <p>
+
+                    Digite el código de verificación
+                    proporcionado.
+
+                </p>
+
+            </div>
+
+
+
+            <div class="paso">
+
+                <span>
+                    02
+                </span>
+
+                <h3>
+                    Consulte
+                </h3>
+
+                <p>
+
+                    El sistema mostrará los documentos
+                    asociados al código.
+
+                </p>
+
+            </div>
+
+
+
+            <div class="paso">
+
+                <span>
+                    03
+                </span>
+
+                <h3>
+                    Descargue o imprima
+                </h3>
+
+                <p>
+
+                    Puede visualizar, imprimir o descargar
+                    cada documento disponible.
+
+                </p>
+
+            </div>
+
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- =====================================
+         MODAL PARA VER DOCUMENTO
+    ====================================== -->
+
+    <div
+        id="modal"
+        class="modal oculto"
+    >
+
+
+        <div class="modal-contenido">
+
+
+            <button
+                id="cerrarModal"
+                class="cerrar"
+                type="button"
+            >
+                ×
+            </button>
+
+
+            <div class="modal-header">
+
+                <img
+                    src="logo.png"
+                    alt="Logo"
+                >
+
+                <div>
+
+                    <span>
+                        VISUALIZACIÓN DOCUMENTAL
+                    </span>
+
+                    <h3 id="tituloModal">
+                        Documento
+                    </h3>
+
+                </div>
+
+            </div>
+
+
+            <div class="imagen-modal">
+
+                <img
+                    id="imagenModal"
+                    src=""
+                    alt="Documento"
+                >
+
+            </div>
+
+
+            <div class="modal-acciones">
+
+                <button
+                    id="imprimirModal"
+                    class="btn-modal imprimir-modal"
+                    type="button"
+                >
+
+                    🖨 Imprimir
+
+                </button>
+
+
+                <a
+                    id="descargarModal"
+                    class="btn-modal descargar-modal"
+                    href=""
+                    download
+                >
+
+                    ↓ Descargar
+
+                </a>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =====================================
+         FOOTER
+    ====================================== -->
+
+    <footer>
+
+        <div class="contenedor footer-inner">
+
+
+            <div class="footer-logo">
+
+                <img
+                    src="logo.png"
+                    alt="Logo"
+                >
+
+                <div>
+
+                    <strong>
+                        Colegio Almirante Padilla I.E.D.
+                    </strong>
+
+                    <p>
+                        Sistema de verificación documental
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <p class="footer-text">
+
+                Interfaz de demostración
+
+            </p>
+
+
+        </div>
+
+    </footer>
+
+
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
